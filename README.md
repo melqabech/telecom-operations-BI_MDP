@@ -1,10 +1,10 @@
 # Telecom Operations Performance & Dynamic Decision Support
 
-Pilotage des interventions télécoms terrain : pipeline Python, base PostgreSQL, rapport Power BI (Power Query, DAX, 5 pages) et aide à la décision dynamique par MDP / Approximate Dynamic Programming.
+Pilotage des interventions télécoms terrain : pipeline Python, base PostgreSQL, rapport Power BI (Power Query, DAX, 5 pages), **automatisation des reportings** (rapports hebdomadaires et mensuels contrôlés, Excel / HTML / PDF, alertes, diffusion par e-mail) et aide à la décision dynamique par MDP / Approximate Dynamic Programming.
 
 > Données d'interventions **synthétiques** (simulation, 12 mois, 5 régions marocaines) : elles ne décrivent aucune entreprise réelle. Les mesures de qualité réseau proviennent de NordicDat (Zenodo 10964584, CC-BY-4.0), bloc indépendant.
 
-Le projet complet (code, données préparées, notebooks, rapports PDF, `Telecom_Operations.pbix`) est dans **`telecom_operations_bi.zip`**. Voir son `README.md` pour l'installation et les résultats.
+Le projet complet (code, données préparées, notebooks, rapports PDF, `Telecom_Operations.pbix`, module d'automatisation des reportings) est dans **`telecom_operations_bi.zip`**. Voir son `README.md` pour l'installation et les résultats.
 
 ## Aperçu du rapport Power BI
 
